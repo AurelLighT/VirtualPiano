@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Piano ✨ - Aranara Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Virtual Piano ✨</h1>
+        <p>Mainkan menggunakan mouse atau tombol keyboard (A, S, D, F, G, H, J, K, L)</p>
+        
+        <div class="piano">
+            <div class="key white" data-note="C" data-key="A"><span>A</span></div>
+            <div class="key black" data-note="Cs" data-key="W"><span>W</span></div>
+            <div class="key white" data-note="D" data-key="S"><span>S</span></div>
+            <div class="key black" data-note="Ds" data-key="E"><span>E</span></div>
+            <div class="key white" data-note="E" data-key="D"><span>D</span></div>
+            <div class="key white" data-note="F" data-key="F"><span>F</span></div>
+            <div class="key black" data-note="Fs" data-key="T"><span>T</span></div>
+            <div class="key white" data-note="G" data-key="G"><span>G</span></div>
+            <div class="key black" data-note="Gs" data-key="Y"><span>Y</span></div>
+            <div class="key white" data-note="A" data-key="H"><span>H</span></div>
+            <div class="key black" data-note="As" data-key="U"><span>U</span></div>
+            <div class="key white" data-note="B" data-key="J"><span>J</span></div>
+            <div class="key white" data-note="C2" data-key="K"><span>K</span></div>
+            <div class="key black" data-note="Cs2" data-key="O"><span>O</span></div>
+            <div class="key white" data-note="D2" data-key="L"><span>L</span></div>
+        </div>
+
+        <div class="volume-control">
+            <span>Volume</span>
+            <input type="range" id="volume" min="0" max="1" step="0.1" value="0.5">
+        </div>
+    </div>
+
+    <!-- Preload Audio Context via JS for better reliability -->
+    <script src="script.js"></script>
+</body>
+</html>
